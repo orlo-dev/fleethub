@@ -1,0 +1,54 @@
+/* Styles for Fleet Hub V1 · Operations Center, scoped to .screen-v1-ops */
+.screen-v1-ops a {
+  color: #123c43;
+}
+
+.screen-v1-ops a:hover {
+  color: #0b2a2f;
+}
+
+.screen-v1-ops .nav a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  border-radius: 10px;
+  color: #d9e9e6;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  min-height: 26px;
+}
+
+.screen-v1-ops .nav a:hover {
+  background: #1c4d55;
+  color: #fff;
+}
+
+.screen-v1-ops .chip {
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  min-height: 36px;
+}
+
+.screen-v1-ops th {
+  font-size: 12px;
+  font-weight: 600;
+  color: #5a6a6e;
+  text-align: left;
+  padding: 10px 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+.screen-v1-ops td {
+  padding: 14px 12px;
+  border-top: 1px solid #ece7d6;
+  font-size: 14px;
+  vertical-align: middle;
+}

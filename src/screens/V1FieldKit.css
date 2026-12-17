@@ -1,0 +1,55 @@
+/* Styles for Fleet Hub V1 · Field load out and strip-down, scoped to .screen-v1-field-kit */
+.screen-v1-field-kit a {
+  color: #123c43;
+}
+
+.screen-v1-field-kit .btn {
+  font: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  border-radius: 14px;
+  min-height: 52px;
+  cursor: pointer;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+
+.screen-v1-field-kit .seg {
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  border-radius: 10px;
+  min-height: 44px;
+  min-width: 64px;
+  cursor: pointer;
+  padding: 0 10px;
+}
+
+.screen-v1-field-kit .hd {
+  background: #123c43;
+  color: #faf7ec;
+  padding: 16px 20px 16px;
+}
+
+.screen-v1-field-kit .back {
+  font: inherit;
+  font-size: 14px;
+  background: none;
+  border: none;
+  color: #b5d3ce;
+  padding: 10px 0;
+  min-height: 44px;
+  cursor: pointer;
+}
+
+.screen-v1-field-kit .h1 {
+  margin: 2px 0 0;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 23px;
+  font-weight: 600;
+  line-height: 1.15;
+}

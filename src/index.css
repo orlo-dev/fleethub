@@ -1,0 +1,7 @@
+/* Base styles shared by every screen. Each screen's own styles live next to it in src/screens. */
+body {
+  margin: 0;
+  background: #faf7ec;
+  color: #263238;
+  font-family: Inter, system-ui, sans-serif;
+}

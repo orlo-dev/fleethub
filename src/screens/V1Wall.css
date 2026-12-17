@@ -1,0 +1,14 @@
+/* Styles for Fleet Hub V1 · Wallboard, scoped to .screen-v1-wall */
+.screen-v1-wall .ctl {
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  min-height: 36px;
+}
+
+.screen-v1-wall .sg {
+  font-family: 'Space Grotesk', sans-serif;
+}

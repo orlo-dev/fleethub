@@ -1,0 +1,16 @@
+/* Styles for Fleet Hub · Sign in, scoped to .screen-sign-in */
+.screen-sign-in .acct {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 16px;
+  border-radius: 14px;
+  background: #fff;
+  border: 1.5px solid #ece7d6;
+  text-decoration: none;
+  color: #263238;
+}
+
+.screen-sign-in .acct:hover {
+  border-color: #123c43;
+}
